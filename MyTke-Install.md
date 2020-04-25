@@ -1,4 +1,4 @@
- [Contents](My TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning) |   <small>[in Russian](MyTke-Install.ru) ![Russian Flag](ru.png)</small>
+[Contents](My TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning)
 
 ---
 
@@ -43,13 +43,13 @@ Well, your next action would be to run the command:
 tclsh ./install.tcl
 ~~~
 
-[[img  src=install1.png]]
+[[images/install1.png]]
 
 ---
  
 If you saw a required package isn't found on your system, try and install it. For this, you should cancel the TKE installation and run an installation of absent package(s). For example, as on the picture:
-[[img  src=install2.png]]
- [[img  src=install3.png]]
+[[images/install2.png]]
+[[images/install3.png]]
 
 ---
  
@@ -59,7 +59,7 @@ If all of required packages are found by TKE, you may continue with TKE installa
 ---
  
 After this, you would get introductory messages of how to run the installed TKE.
-[[img  src=install5.png]]
+[[images/install5.png]]
 
 ---
  
@@ -74,22 +74,22 @@ Well, let's run TKE first time, using the recommended command:
 ~~~
 
 We would see the Welcome dialogs:
-[[img  src=install6.png]]
- [[img  src=install7.png]]
- [[img  src=install8.png]]
+[[images/install6.png]]
+[[images/install7.png]]
+[[images/install8.png]]
 
 ---
  
 The dialogs are quite eloquent, so perhaps you would act as is right with clicking "Next", "Next", "Finish". The initialization of TKE (i.e. ~/.tke) is done, TKE is ready for use.
-[[img  src=installed1.png]]
+[[images/installed1.png]]
 
 ---
  
 You may select one of various methods to run TKE. For example, on my Debian I created the .desktop TKE link. See the illustrative pictures below. By the way, you may notice where the TKE icons are located.
-[[img  src=installed21.png]]
-[[img  src=installed22.png]]
-[[img  src=installed23.png]]
-[[img  src=installed24.png]]
+[[images/installed21.png]]
+[[images/installed22.png]]
+[[images/installed23.png]]
+[[images/installed24.png]]
 
 ---
 
