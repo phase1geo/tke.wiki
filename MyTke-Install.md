@@ -1,13 +1,13 @@
- [Contents](My TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning) |   <small>[in Russian](MyTke-Install.ru) [[img  src=ru.png]]</small>
+ [Contents](My TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning) |   <small>[in Russian](MyTke-Install.ru) ![Russian Flag](ru.png)</small>
 
 ---
 
 There are several ways to install TKE:
 
-*     by using the installer (on Windows)
-*    by unpacking .tgz archive with the installation afterwards
-*     by downloading TKE snapshot
-*     by cloning TKE repository
+* by using the installer (on Windows)
+* by unpacking .tgz archive with the installation afterwards
+* by downloading TKE snapshot
+* by cloning TKE repository
 
 The Windows installer works straightforward. It results in a stand-alone tke.exe that is used straightforward as well. However it doesn't provide a great freedom in customization. So, the Windows installer and its resulting tke.exe are ignored on these pages of [My TKE], entirely.
 
