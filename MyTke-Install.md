@@ -78,23 +78,31 @@ Well, let's run TKE first time, using the recommended command:
 ~~~
 
 We would see the Welcome dialogs:
-[[images/install6.png]]
-[[images/install7.png]]
-[[images/install8.png]]
 
+---
+[[images/install6.png]]
+---
+[[images/install7.png]]
+---
+[[images/install8.png]]
 ---
  
 The dialogs are quite eloquent, so perhaps you would act as is right with clicking "Next", "Next", "Finish". The initialization of TKE (i.e. ~/.tke) is done, TKE is ready for use.
-[[images/installed1.png]]
 
+---
+[[images/installed1.png]]
 ---
  
 You may select one of various methods to run TKE. For example, on my Debian I created the .desktop TKE link. See the illustrative pictures below. By the way, you may notice where the TKE icons are located.
-[[images/installed21.png]]
-[[images/installed22.png]]
-[[images/installed23.png]]
-[[images/installed24.png]]
 
+---
+[[images/installed21.png]]
+---
+[[images/installed22.png]]
+---
+[[images/installed23.png]]
+---
+[[images/installed24.png]]
 ---
 
  [Contents](My-TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning)
