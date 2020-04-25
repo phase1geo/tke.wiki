@@ -16,7 +16,6 @@ This page contains a list of articles describing various "tips & tricks" for get
 * [[Markdown Table Beautifier Plugin]]
 * [[Line Wrapping]]
 * [[Inserting Enumerations]]
-* [[Default Open/Save Dialog Directory]]
 * [[Auto-Completing HTML-XML Tags]]
 * [[Sidebar Ordering and Keyboard Selection]]
 * [[Deleting Vs Trashing]]
