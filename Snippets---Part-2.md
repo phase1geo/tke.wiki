@@ -33,7 +33,7 @@ To create the snippet, select the **Edit / Snippets / Edit User** menu command. 
 To add a new snippet, click on the **Add** button at the bottom of the panel. This will change the snippet manager display to allow for the creation of the new snippet.
 
 ---
-[[images/snippets/editor.png]]
+[[images/snippets-editor.png]]
 ---
 
 Specify the keyword that will be expanded when typed. In our example, the keyword is **hw**. In the expand text editor below, we will enter the text that will replace the keyword string. In our example, that text will simply be the string **"Hello World!"**. After the keyword and expanded text are entered, click on the **Save** button to save the snippet and return the view back to the snippets manager. You can also click the **Cancel** button to return to the snippet manager without saving the snippet.
