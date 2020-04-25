@@ -43,24 +43,28 @@ Well, your next action would be to run the command:
 tclsh ./install.tcl
 ~~~
 
+---
 [[images/install1.png]]
-
 ---
  
 If you saw a required package isn't found on your system, try and install it. For this, you should cancel the TKE installation and run an installation of absent package(s). For example, as on the picture:
-[[images/install2.png]]
-[[images/install3.png]]
 
+---
+[[images/install2.png]]
+---
+[[images/install3.png]]
 ---
  
 If all of required packages are found by TKE, you may continue with TKE installation. At first, you should enter the directory name for future location of TKE. Then, you should confirm it with pressing "y" and Return/Enter key.
-[[img  src=install4.png]]
 
+---
+[[images/install4.png]]
 ---
  
 After this, you would get introductory messages of how to run the installed TKE.
-[[images/install5.png]]
 
+---
+[[images/install5.png]]
 ---
  
 By now, what you perhaps should take account of is the importance of ~/.tke directory. It is where TKE keeps the user's preferences and general customizing stuff along with third party plugins and saved options. You would find it useful to backup this ~/.tke from time to time.
