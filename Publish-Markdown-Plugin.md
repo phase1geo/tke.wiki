@@ -2,7 +2,7 @@ In our last tip, we went over how to manually order files and directories within
  
 After the plugin is installed, it is accessible by right-clicking on a sidebar item. If the item is a directory, all files within the directory and all of its subdirectories will be traversed and organized, in order, into a single temporary Markdown file. After this is complete, the export window will be displayed.
 
-<center>[[img src="Screen Shot 2.png" alt="Publish Markdown Output Selector"]]</center>
+<center> ![Publish Markdown Output Selector](images/publish-markdown-image-2.png) </center>
 
  If you want to save the file, select "Publish To", select a directory to save the file to, and click "Publish".
  
