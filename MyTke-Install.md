@@ -1,4 +1,4 @@
-[Contents](My TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning)
+[Contents](My-TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning)
 
 ---
 
@@ -93,4 +93,4 @@ You may select one of various methods to run TKE. For example, on my Debian I cr
 
 ---
 
- [Contents](My TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning)
+ [Contents](My-TKE) | [Previous](MyTke-Intro) | [Next](MyTke-Tuning)
