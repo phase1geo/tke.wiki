@@ -2,7 +2,9 @@ In our last tip, we went over how to manually order files and directories within
  
 After the plugin is installed, it is accessible by right-clicking on a sidebar item. If the item is a directory, all files within the directory and all of its subdirectories will be traversed and organized, in order, into a single temporary Markdown file. After this is complete, the export window will be displayed.
 
-<center> ![Publish Markdown Output Selector](images/publish-markdown-image-2.png) </center>
+***
+[[images/publish-markdown-image-2.png]]
+---
 
  If you want to save the file, select "Publish To", select a directory to save the file to, and click "Publish".
  
@@ -14,6 +16,8 @@ After the plugin is installed, it is accessible by right-clicking on a sidebar i
 
 The Publish Markdown plugin has several options to configure its behavior that are accessible from the Preferences window within the Plugin panel. Select the "publish_markdown" option from the pull-down menu to reveal the options.
 
-<center>[[img src="Screen Shot 1.png" alt="Publish Markdown Preferences"]]</center>
+---
+[[images/publish-markdown-image-2.png]]
+---
 
 You can specify an alternative Markdown processor, select which file extensions will be considered for inclusion, select which file patterns can be used to ignore certain files and setup the external applications that can be accessed by this plugin.
