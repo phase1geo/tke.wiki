@@ -1,4 +1,4 @@
-<small>[in Russian](My TKE.ru) ![Russian Flag](ru.png)</small>
+[in Russian](My TKE.ru) [[images/ru.png]]
 
 ---
 
