@@ -47,7 +47,7 @@ This page contains a list of articles describing various "tips & tricks" for get
 * [[Sidebar Multi-File Selection]]
 * [[Notebook Tabs]]
 * [[Script Execution]]
-* [Toggle Comment]]
+* [[Toggle Comment]]
 * [[The Command Launcher - Part 4]]
 * [[The Command Launcher - Part 3]]
 * [[The Command Launcher - Part 2]]
