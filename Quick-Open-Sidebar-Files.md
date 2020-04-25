@@ -12,4 +12,4 @@ Keep in mind that for this feature to work properly, you must have the file’s 
 [[images/quick-open-how-it-works.png]]
 ---
 
-Fast, mouse-less and super convenient. No go and commit it to muscle memory!
+Fast, mouse-less and super convenient. Now go and commit it to muscle memory!
