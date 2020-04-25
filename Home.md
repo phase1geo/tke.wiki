@@ -2,6 +2,6 @@
 
 This is main page containing links to various bodies of documentation for the TKE project. Click on a link below.
 
-- [[Tips & Tricks]]
+- [[Tips and Tricks]]
 
 - [[My TKE]]
