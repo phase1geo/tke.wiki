@@ -1,4 +1,4 @@
-[in Russian](My TKE.ru) [[images/ru.png]]
+[in Russian](MyTKE.ru) [[images/ru.png]]
 
 ---
 
