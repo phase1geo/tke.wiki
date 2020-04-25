@@ -13,10 +13,10 @@ The Windows installer works straightforward. It results in a stand-alone tke.exe
 
 The TKE snapshot is useful if you want to get the freshest (developed now) version of TKE. This snapshot is a ready-to-use directory of TKE, so you may look at it as the installed TKE. The snapshot weighs **~ 60 Mb**. To get a snapshot, you may use **Download Snapshot** button from [Code](https://sourceforge.net/p/tke/code/ci/default/tree/) page.
 
-The TKE clone is useful if you want to participate in TKE development. The clone weighs **~ 430 Mb** (on 24 Feb'19). To get a clone, you may use the **hg** command from [Code](https://sourceforge.net/p/tke/code/ci/default/tree/) page (of course, you should have [Mercurial VCS](https://www.mercurial-scm.org/) installed and configured beforehand).  For example, I use the following command:
+The TKE clone is useful if you want to participate in TKE development. The clone weighs **~ 430 Mb** (on 24 Feb'19). To get a clone, you may use the **git** command from [Code](git@github.com:phase1geo/tke.git) page.  For example, I use the following command:
 
 ~~~
-hg clone ssh://aplsimple@hg.code.sf.net/p/tke/code tke-code
+git clone git@github.com:aplsimple/tke.git
 ~~~
 
 Both the snapshot's and clone's TKE are started with the command:
