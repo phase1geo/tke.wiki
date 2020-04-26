@@ -1,5 +1,3 @@
-# Changing Font Sizes
-
 Font size is a funny thing.  What looks good and works well for one person may not for another.  For this reason, TKE allows the user to permanently or temporarily increase or decrease the font size for the following UI elements:
 
 * Editing buffer
